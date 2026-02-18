@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Good Luck!</h2>
+    <form method="POST">
+        {% for q in questions %}
+            <p><strong>{{ loop.index }}. {{ q.text }}</strong></p>
+            <input type="radio" name="{{ q.text }}" value="A"> {{ q.options.A }}<br>
+            <input type="radio" name="{{ q.text }}" value="B"> {{ q.options.B }}<br>
+            <input type="radio" name="{{ q.text }}" value="C"> {{ q.options.C }}<br>
+            <input type="radio" name="{{ q.text }}" value="D"> {{ q.options.D }}<br>
+            <hr>
+        {% endfor %}
+        <button type="submit">Submit Answers</button>
+    </form>
+</body>
+</html>
